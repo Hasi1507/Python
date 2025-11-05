@@ -1,0 +1,14 @@
+DICT DATA STRUCTURE
+--------------------
+
+we can use list ,tuple and set to represent a group of individual objects as single entity.
+
+Eg:
+---
+     rollno->name
+     phone number->address
+     ipaddress->domain name
+
+---> Duplicate keys are not allowed but values can be duplicated.
+
+
